@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--selection-fg);
+}
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: 'Geist Variable', sans-serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --stripe: #c6cbd1;
+  --stripe-light: #d3d8dd;
+  --stripe-end: #bcc2c9;
+  --section-start: #dadee2;
+  --section-end: #b7bec6;
+  --panel-start: #e4e7eb;
+  --panel-mid: #c7cdd4;
+  --panel-strong: #aeb6bf;
+  --panel-strong-alt: #d6dade;
+  --panel-paper: #ede7da;
+  --panel-dark: #1e2126;
+  --panel-dark-strong: #8a929b;
+  --text-primary: #2b2f36;
+  --text-secondary: #3a3f47;
+  --text-muted: #5b6470;
+  --accent: #b8863e;
+  --accent-light: #f3e3b8;
+  --accent-strong: #d9b876;
+  --accent-glow: rgba(95,217,122,0.7);
+  --footer-end: #9ba3ac;
+  --border-color: rgba(0, 0, 0, 0.2);
+  --border-strong: rgba(0, 0, 0, 0.35);
+  --selection-bg: #9333ea;
+  --selection-fg: #ffffff;
+  --panel-border: rgba(0, 0, 0, 0.2);
+}
+
+.dark {
+  --background: #09090b;
+  --foreground: #f8fafc;
+  --stripe: #2f3745;
+  --stripe-light: #37445a;
+  --stripe-end: #2f3a51;
+  --section-start: #1b2430;
+  --section-end: #111820;
+  --panel-start: #2f373f;
+  --panel-mid: #25303b;
+  --panel-strong: #1f2934;
+  --panel-strong-alt: #1a232d;
+  --panel-paper: #222b38;
+  --panel-dark: #0e1219;
+  --panel-dark-strong: #1b2530;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent: #d8b871;
+  --accent-light: #f4e7b8;
+  --accent-strong: #b88f52;
+  --accent-glow: rgba(216,184,113,0.75);
+  --footer-end: #4b5563;
+  --border-color: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --selection-bg: #7c3aed;
+  --selection-fg: #ffffff;
+  --panel-border: rgba(255, 255, 255, 0.15);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}

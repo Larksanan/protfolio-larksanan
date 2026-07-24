@@ -1,0 +1,115 @@
+:root,
+[data-theme="light"] {
+  --bg-a: #C6CBD1;
+  --bg-b: #D3D8DD;
+  --bg-c: #BCC2C9;
+  --bg-grad-start: #DADEE2;
+  --bg-grad-end: #B7BEC6;
+
+  --panel-start: #E4E7EB;
+  --panel-mid: #C7CDD4;
+  --panel-strong: #AEB6BF;
+
+  --plate-start: #D6DADE;
+  --plate-end: #B7BEC6;
+  --plate-dark-start: #AEB6BF;
+  --plate-dark-end: #8A929B;
+
+  --paper-bg: #EDE7DA;
+  --paper-text: #2B2F36;
+
+  --track-bg: #8A929B;
+  --input-bg: #1E2126;
+  --input-text: #EDE7DA;
+
+  --text-primary: #2B2F36;
+  --text-secondary: #3A3F47;
+  --text-muted: #5B6470;
+
+  --brass-start: #F0DFB8;
+  --brass-mid: #D9B876;
+  --brass-end: #B8863E;
+  --brass-dark: #6B4A1E;
+
+  --accent: #B8863E;
+  --success: #5FD97A;
+  --danger: #D64545;
+
+  --border-color: rgba(0, 0, 0, 0.2);
+  --shadow-soft: rgba(0, 0, 0, 0.25);
+  --highlight-soft: rgba(255, 255, 255, 0.6);
+
+  /* Header-specific aliases */
+  --stripe: var(--bg-a);
+  --stripe-light: var(--bg-b);
+  --stripe-end: var(--bg-c);
+  --panel-strong-alt: var(--panel-strong);
+  --section-end: var(--bg-grad-end);
+  --panel-paper: var(--paper-bg);
+  --accent-light: var(--brass-start);
+  --accent-strong: var(--brass-mid);
+  --accent-glow: rgba(184, 134, 62, 0.6);
+}
+
+[data-theme="dark"] {
+  --bg-a: #1B1D21;
+  --bg-b: #24272C;
+  --bg-c: #17191C;
+  --bg-grad-start: #22252A;
+  --bg-grad-end: #14161A;
+
+  --panel-start: #3D424B;
+  --panel-mid: #2B2F36;
+  --panel-strong: #1E2126;
+
+  --plate-start: #33373F;
+  --plate-end: #1F2226;
+  --plate-dark-start: #24272C;
+  --plate-dark-end: #16181B;
+
+  --paper-bg: #2B2F36;
+  --paper-text: #EDE7DA;
+
+  --track-bg: #14161A;
+  --input-bg: #0C0D0F;
+  --input-text: #EDE7DA;
+
+  --text-primary: #EDE7DA;
+  --text-secondary: #C7CDD4;
+  --text-muted: #8A929B;
+
+  --brass-start: #E8CE94;
+  --brass-mid: #C79A4E;
+  --brass-end: #9C6F2E;
+  --brass-dark: #5A3E19;
+
+  --accent: #C79A4E;
+  --success: #57C46E;
+  --danger: #D9534F;
+
+  --border-color: rgba(255, 255, 255, 0.12);
+  --shadow-soft: rgba(0, 0, 0, 0.55);
+  --highlight-soft: rgba(255, 255, 255, 0.12);
+
+  /* Header-specific aliases */
+  --stripe: var(--bg-a);
+  --stripe-light: var(--bg-b);
+  --stripe-end: var(--bg-c);
+  --panel-strong-alt: var(--panel-strong);
+  --section-end: var(--bg-grad-end);
+  --panel-paper: var(--paper-bg);
+  --accent-light: var(--brass-start);
+  --accent-strong: var(--brass-mid);
+  --accent-glow: rgba(199, 154, 78, 0.55);
+}
+
+body {
+  background: var(--bg-grad-end);
+}
+
+section,
+button,
+a,
+div {
+  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+}
